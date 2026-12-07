@@ -1,0 +1,7 @@
+{
+  // Static site on Cloudflare Workers (assets only, no server code).
+  "name": "github-wrapped-roast",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "github-wrapped.thethomas.tech", "custom_domain": true }]
+}

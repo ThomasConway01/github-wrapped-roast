@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Wrapped, Roasted: your year in commits</title>
+    <meta name="description" content="Type a GitHub username, get a funny story of the year: busiest day, longest streak, top languages, late-night commits and the repo you ghosted. No login. Downloadable card." />
+    <meta property="og:title" content="GitHub Wrapped, Roasted" />
+    <meta property="og:description" content="Your year in commits, gently roasted. No login." />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <main>
+      <section id="screen-home" class="panel">
+        <p class="kicker">Hackyard Yard #8 · Wrapped</p>
+        <h1>GitHub Wrapped, <span>roasted</span></h1>
+        <p class="lead">Type any public username. We read the commits and tell your year back to you, with love and a little cruelty. No login.</p>
+        <form id="form" autocomplete="off">
+          <input id="user" placeholder="github username" aria-label="GitHub username" autocapitalize="off" spellcheck="false" />
+          <button id="go" type="submit">Wrap me</button>
+        </form>
+        <p id="status" role="status"></p>
+        <button id="demo-btn" class="ghost hidden" type="button">Use demo data</button>
+        <p class="small">No account handy? <a href="#" id="demo-link">Try demo data</a>. Only public data, nothing is stored.</p>
+      </section>
+
+      <section id="screen-story" class="hidden">
+        <div id="bars" class="bars"></div>
+        <article id="slide" class="slide"></article>
+        <div class="nav"><button id="prev" class="ghost" type="button">Back</button><button id="next" type="button">Next</button></div>
+      </section>
+
+      <section id="screen-card" class="panel hidden">
+        <canvas id="card" aria-label="Your shareable Wrapped card"></canvas>
+        <div class="nav"><button id="download" type="button">Download PNG</button><button id="share" class="ghost" type="button">Share</button></div>
+        <button id="again" class="ghost" type="button">Wrap someone else</button>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
